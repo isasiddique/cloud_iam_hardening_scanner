@@ -1,0 +1,34 @@
+[
+    {
+        "cloudIAMAuditIdentifier": "IAM-00001",
+        "identityPrincipalMetadata": {
+            "monitoredIdentityPrincipal": "user:unverified_automation",
+            "assignedCloudSecurityRole": "roles/storage.admin"
+        },
+        "resourceEntitlementTelemetry": {
+            "targetedResourceScope": "public.storage.buckets",
+            "multiFactorAuthenticationVerified": "False"
+        },
+        "platformDevSecOpsGovernance": {
+            "identityComplianceStatus": "CRITICAL_PRIVILEGE_DRIFT_DETECTED",
+            "ZetaAgentActionDirective": "EXECUTE_AUTOMATED_IAM_KEY_REVOCATION_AND_ISOLATION",
+            "infrastructureResponseStatusCode": 403
+        }
+    },
+    {
+        "cloudIAMAuditIdentifier": "IAM-00002",
+        "identityPrincipalMetadata": {
+            "monitoredIdentityPrincipal": "user:contractor_dev",
+            "assignedCloudSecurityRole": "roles/owner"
+        },
+        "resourceEntitlementTelemetry": {
+            "targetedResourceScope": "all.resources",
+            "multiFactorAuthenticationVerified": "False"
+        },
+        "platformDevSecOpsGovernance": {
+            "identityComplianceStatus": "CRITICAL_PRIVILEGE_DRIFT_DETECTED",
+            "ZetaAgentActionDirective": "EXECUTE_AUTOMATED_IAM_KEY_REVOCATION_AND_ISOLATION",
+            "infrastructureResponseStatusCode": 403
+        }
+    }
+]
